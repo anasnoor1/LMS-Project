@@ -1,0 +1,67 @@
+/* Basic styling for Student Dashboard */
+.container.student-dashboard-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.user-crud-title {
+  margin: 0 0 16px 0;
+  font-size: 24px;
+}
+
+.user-form {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.form-group {
+  margin-bottom: 12px;
+}
+
+.form-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-primary { background-color: #2563eb; color: white; }
+.btn-secondary { background-color: #6b7280; color: white; }
+.btn-warning { background-color: #f59e0b; color: black; }
+.btn-danger { background-color: #ef4444; color: white; }
+
+.users-list { margin-top: 24px; }
+.users-table {
+  width: 100%;
+  border: 1px solid #e5e7eb;
+}
+
+.users-table th, .users-table td {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.error-text { color: #ef4444; font-size: 12px; margin-top: 4px; }
+.loading-message, .empty-message { color: #374151; }
+
+.courses-actions .btn { margin-right: 6px; }

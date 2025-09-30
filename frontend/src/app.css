@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+/* Global page layout */
+html, body, #root { height: 100%; }
+/* Soft gray/blue background like the mockup */
+body { @apply bg-[#f3f6f9] text-slate-700; }
+
+/* Centered wrapper for the stacked auth card */
+.auth-wrapper { @apply relative w-full min-h-screen flex items-center justify-center p-6; }
+
+/* Rotated cyan backdrop layer */
+.auth-layer {
+  /* Lighter sky backdrop */
+  @apply absolute rounded-2xl bg-[#38bdf8] shadow-lg; /* tailwind sky-400 */
+  width: 360px; height: 380px; transform: rotate(-8deg);
+}
+
+/* Foreground white card */
+.auth-card {
+  @apply relative bg-white shadow-md rounded-2xl border border-slate-100 p-6 w-[360px];
+}
+
+/* Headline */
+.auth-card h2 { @apply text-2xl font-semibold text-slate-700 mb-6; }
+
+/* Inputs with minimal underline look */
+.auth-card input[type="text"],
+.auth-card input[type="email"],
+.auth-card input[type="password"] {
+  @apply w-full border-0 border-b border-slate-200 rounded-none px-0 py-2 text-slate-700
+         bg-transparent focus:ring-0 focus:border-[#7dd3fc] placeholder-slate-400; /* sky-300 */
+}
+
+/* Spacing between inputs */
+.auth-field { @apply mb-4; }
+
+/* Cyan submit button */
+.auth-card button {
+  /* Softer sky primary */
+  @apply inline-flex items-center justify-center rounded-md bg-[#7dd3fc] text-slate-800
+         text-sm font-medium px-4 py-2 shadow hover:bg-[#38bdf8] hover:text-white active:bg-[#0ea5e9] transition;
+}
+
+
+/* Links */
+.link { @apply text-blue-700 hover:text-blue-800 underline; }
+
+/* Errors & toasts */
+.error { @apply text-rose-600 text-sm; }
+.toast-success { @apply bg-emerald-600 text-white; }
+.toast-error { @apply bg-rose-600 text-white; }
+
+/* Tables */
+.table { @apply w-full border-collapse; }
+.table thead th { @apply bg-blue-600 text-white text-sm font-semibold px-3 py-2; }
+.table tbody td { @apply text-sm px-3 py-2 border border-gray-200; }
+.table-actions button { @apply mr-2; }
+
+/* Utility spacing wrappers */
+.section { @apply my-6; }
+.center { @apply text-center; }
